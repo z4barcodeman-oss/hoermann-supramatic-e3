@@ -1,6 +1,6 @@
 # Bestückung pro Garagentorbox
 
-Arbeitsstand für Revision 1.2 von Interface- und Netzteilplatine. Werte und Bezeichnungen beziehen sich jeweils auf die angegebene Platine. Für die Bestellung sind bei Bauteilen ohne genaue Typangabe Gehäuse, Rastermaß und Nennwerte noch mit der EasyEDA-Stückliste abzugleichen.
+Arbeitsstand für Revision 1.2 von Interface- und Netzteilplatine. Werte und Bezeichnungen beziehen sich jeweils auf die angegebene Platine. Grundlage sind die beiden EasyEDA-PCB-Exporte vom 06.12.2026. Die Mengen geben die bestückten Teile pro Box an.
 
 ## ESP32-Interfaceplatine
 
@@ -41,6 +41,29 @@ TP1 ist der gemeinsame Massebezug. Die Messpunkte sind blanke Pads auf der Obers
 | J3 | 1 | Dreipolige Netzklemme, mittlere Position frei |
 | J4 | 1 | Zweipoliger 5-V-Ausgang |
 | J5 | 1 | Vierpoliger LED-Anschluss. Pin 3 ist LED− für Grün, Pin 4 ist +5 V. Pins 1 und 2 sind frei. |
+
+## Beschaffung für Revision 1.2
+
+Die LCSC-Links führen zum jeweiligen Typ. Neu recherchierte Typen sind Bestückungsvorschläge. Die tatsächlich eingesetzten Module und Steckverbinder dienen als mechanische Referenz.
+
+| Platine und Position | Ausführung | Bezug oder Prüfstand |
+|---|---|---|
+| Interface R1 | 10 kΩ, axial, 1 %, 0,25 W, Raster 7,62 mm | Yageo MFR-25FBF52-10K · [C1519255](https://www.lcsc.com/product-detail/C1519255.html) |
+| Interface R2 und Netzteil R1 | Je 1 × 2,2 kΩ, axial, 1 %, 0,25 W, Raster 7,62 mm | Yageo MFR-25FTE52-2K2 · [C172997](https://www.lcsc.com/product-detail/C172997.html) |
+| Interface R3 | 120 Ω, DNP, Bestellmenge 0 | Der CSV-Export fasst R3 und R2 unter 2,2 kΩ zusammen. Für die Interfaceplatine wird ein einziger 2,2-kΩ-Widerstand benötigt. |
+| Interface C1 und Netzteil C4 | Je 100 nF, radial, Raster 5,08 mm | Vorschlag FH CT4-0805B104K500F3, X7R, 50 V · [C385200](https://www.lcsc.com/product-detail/C385200.html). Footprintkörper 4,5 × 3,5 mm und Drahtmaß vor Bestellung abgleichen. |
+| Interface C2 und Netzteil C3 | Je 100 µF, radial, Ø 5 mm, Raster 2,54 mm laut CAD | Exakten Elko anhand von Typ, Spannungsfestigkeit, Bauhöhe und Anschlussabstand ergänzen. |
+| Interface U1 und U2 | 30-poliges USB-C-DevKit und HW-0519 | Eigene Modul-Footprints. Bezugsnummern der getesteten Varianten offen. |
+| Interface U3 | AOI4185, TO-251A, bedrahtet | AOS · [C7214578](https://www.lcsc.com/product-detail/C7214578.html) |
+| Interface J1 | Zweipoliger XH-Anschluss | CSV nennt C9900003929. Bauform und Gegenstecker am Muster prüfen. |
+| Interface J2 | KF301-5.0-3P, Raster 5,00 mm | KEFA · [C474882](https://www.lcsc.com/product-detail/C474882.html) |
+| Interface J3 | LED-Anschluss, 1 × 2, Raster 2,54 mm | [C49661](https://www.lcsc.com/product-detail/C49661.html) aus dem Export ist eine Buchsenleiste. Stift- oder Buchsenausführung passend zum LED-Kabel bestätigen. |
+| Netzteil U4 | IRM-10-5 | Mean Well · [C2857903](https://www.lcsc.com/product-detail/C2857903.html) |
+| Netzteil F1, Halter | ESKA 508.000 für 5 × 20 mm | Conrad 1367476 |
+| Netzteil F1, Einsatz | 1 × T 1 A, 250 V AC, 5 × 20 mm gemäß Aufdruck | Separat zum Halter beschaffen. Genaue Ausführung und Ausschaltvermögen anhand des eingesetzten Sicherungstyps ergänzen. |
+| Netzteil J3 | Netzanschluss, äußere Positionen L und N | Export nennt C2974925 / Phoenix Contact 1715857. Der Footprint trägt den Zusatz 2PAD. Der [Hersteller](https://www.phoenixcontact.com/de-de/produkte/leiterplattenklemme-mkds-15-3-508-bd1-3-1715857) beschreibt drei Positionen mit je einem Lötpin. Vor Bestellung Lochbild und tatsächlich verwendete Klemme vergleichen. |
+| Netzteil J4 | Zweipoliger 5-V-Ausgang | Der Footprint nennt XH, Raster 2,50 mm. Die exportierte [C92151](https://www.lcsc.com/product-detail/C92151.html) ist ein Phoenix-Contact-Stecker mit Raster 5,08 mm. Bestellnummer anhand der bestückten Platine klären. |
+| Netzteil J5 | Stiftleiste, 1 × 4, Raster 2,54 mm | XYECONN · [C54110161](https://www.lcsc.com/product-detail/C54110161.html) |
 
 ## Anzeigeplatine im Deckel
 
