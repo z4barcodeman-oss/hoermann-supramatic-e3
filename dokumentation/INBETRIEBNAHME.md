@@ -2,6 +2,8 @@
 
 [English](COMMISSIONING_EN.md)
 
+> **Voraussetzungen für den Nachbau.** Dieses Projekt richtet sich an Personen mit praktischer Erfahrung in der Elektronik. Wer die Box nachbaut, sollte einen Verdrahtungsplan lesen, bedrahtete Bauteile löten, Pinbelegungen und Polarität prüfen und Fehler auf der Kleinspannungsseite mit dem Multimeter eingrenzen können. Arbeiten am 230-V-Netzteil setzen die Qualifikation als Elektrofachkraft voraus.
+
 **Nachbau und Inbetriebnahme erfolgen in eigener Verantwortung. Als Autor übernehme ich keine Garantie für die Funktion des jeweiligen Nachbaus.**
 
 Diese Anleitung führt vom neuen ESP32 bis zur ersten Bedienung in Home Assistant. Sie bezieht sich auf das USB-C-DevKit mit insgesamt 30 Pins (2 × 15), das RS485-Modul HW-0519 und die englischen Entitätsnamen der [ESPHome-Vorlage](../esphome/garage-door.yaml).
