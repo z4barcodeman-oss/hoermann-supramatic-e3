@@ -24,7 +24,7 @@ Quantities refer to one assembled box. Reference designators are local to each b
 | R2 | 1 | 2.2 kΩ series resistor for the blue LED, axial, 1%, 0.25 W, 7.62 mm pitch. [Yageo MFR-25FTE52-2K2](https://www.lcsc.com/product-detail/C172997.html) |
 | R3 | 0 | 120 Ω across A+ and B−. Leave empty (DNP), although the rendering shows a resistor. The CSV groups R3 with R2 in error. Order one 2.2 kΩ resistor for this board. |
 | C1 | 1 | 100 nF radial, 5.08 mm pitch. Suggested X7R, 50 V. Check 4.5 × 3.5 mm body and lead dimensions. [FH CT4-0805B104K500F3](https://www.lcsc.com/product-detail/C385200.html) |
-| C2 | 1 | 100 µF polarised electrolytic. Observe +. CAD footprint Ø 5 mm, pitch 2.54 mm. Confirm exact part, voltage rating, height and lead spacing. |
+| C2 | 1 | Frolyt E-KS3243, 100 µF / 25 V, ±20 %, radial, Ø 6.8 × 12.5 mm, 2.5 mm lead pitch. Observe polarity. Allow clearance for the larger body around the Ø 5 mm CAD outline (2.54 mm pitch). [Conrad 3046260](https://www.conrad.de/de/p/3046260.html) |
 | J1 | 1 | Two-pin power input, schematic XH-2P-2.54. Export lists C9900003929. Check mating connector against sample. |
 | J2 | 1 | Three-pin bus terminal, KF301-5.0-3P, pitch 5.00 mm. [KEFA C474882](https://www.lcsc.com/product-detail/C474882.html) |
 | J3 | 1 | Two-pin LED connector, 2.54 mm. Pin 1 feeds blue LED1 anode via R2, pin 2 is ground. Rendering reads “LED gn”. Export part is a female header. Match header type to cable. [C49661](https://www.lcsc.com/product-detail/C49661.html) |
@@ -38,7 +38,7 @@ Quantities refer to one assembled box. Reference designators are local to each b
 | Ref. | Qty | Part and assembly notes |
 |---|---:|---|
 | U4 | 1 | Mean Well IRM-10-5, 5 V output. [C2857903](https://www.lcsc.com/product-detail/C2857903.html) |
-| F1 | 1 holder + 1 fuse | ESKA 508.000 holder with fuse extractor. [Conrad 1367476](https://www.conrad.de/de/p/eska-508-000-508-000-sicherungshalter-mit-ausziehhilfe-passend-fuer-sicherungen-feinsicherung-5-x-20-mm-6-3-a-250-v-1-s-1367476.html). Obtain fuse separately. Board marking T 1 A, 250 V AC, 5 × 20 mm. Confirm exact fuse type and breaking capacity. Rendering shows the empty holder. |
+| F1 | 1 holder + 1 fuse | ESKA 508.000 holder with fuse extractor. [Conrad 1367476](https://www.conrad.de/de/p/eska-508-000-508-000-sicherungshalter-mit-ausziehhilfe-passend-fuer-sicherungen-feinsicherung-5-x-20-mm-6-3-a-250-v-1-s-1367476.html). Obtain fuse separately. Board marking T 1 A, 250 V AC, 5 × 20 mm. Installed fuse: [FSP 119.000](https://www.fsp-pueschel.de/seiten/feinsich/119000v.html), ceramic, high breaking capacity H (1,500 A), IEC 60127-2 sheet 5. Example with matching ratings: ESKA 522.717, pack of ten. [Conrad 524358](https://www.conrad.de/de/p/eska-522-717-522717-feinsicherung-o-x-l-5-mm-x-20-mm-1-a-250-v-traege-t-inhalt-10-st-524358.html). Rendering shows the empty holder. |
 | R1 | 1 | 2.2 kΩ for green LED, previously R20. Same axial type as interface R2. |
 | C3 / C4 | 1 each | C3: 100 µF polarised, observe +, same dimensions as interface C2. C4: 100 nF, same specification as interface C1. |
 | J3 | 1 | Phoenix Contact MKDS 1,5/3-5,08, three positions, 5.08 mm pitch. Clip the centre solder pin before insertion. Fit the outer pins at N and L as marked on the two-pad footprint. [Conrad 743464](https://www.conrad.de/de/p/743464.html) · [Manufacturer drawing, 1715734](https://www.phoenixcontact.com/de-de/produkte/leiterplattenklemme-mkds-15-3-508-1715734) |
