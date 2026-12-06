@@ -4,6 +4,17 @@ Arbeitsstand für Revision 1.2 von Interface- und Netzteilplatine. Werte und Bez
 
 **Die Bezugsquellen sind Beispiele.** Die Liste enthält Bezugsquellen aus dem Projekt und ergänzend recherchierte Artikel. Wer die Box nachbaut, entscheidet selbst, welches passende Bauteil er bei welchem Anbieter kauft. Bei Alternativen bitte die elektrischen Daten, das Anschlussbild und die Einbaumaße mit der jeweiligen Position vergleichen.
 
+## Anschlussmaterial pro Garagentorbox
+
+| Material | Bedarf | Auswahl |
+|---|---|---|
+| Hörmann-Systemleitung, 6-adrig, mit Systemstecker | 1 Leitungsabschnitt mit einem Systemstecker pro Tor | Länge passend zum Leitungsweg zwischen Antrieb und Box wählen. Bezugsbeispiel für die beidseitig konfektionierte 2-m-Ausführung: [Tor7, Art.-Nr. 637935](https://www.tor7.de/hoermann-systemleitung-mit-systemsteckern-6-adrig?number=637935). |
+| Aderendhülsen | 1 pro feindrähtigem Leiterende an einer Schraubklemme | Hülse passend zum Leiterquerschnitt und zur jeweiligen Klemme auswählen. |
+
+**Beispiel aus dem Aufbau mit zwei Toren:** Eine 2-m-Systemleitung wurde in der Mitte geteilt. So entstanden zwei etwa 1 m lange Anschlussleitungen mit jeweils einem Systemstecker am Antrieb und einem offenen Ende für die Busklemme J2 der Interfaceplatine.
+
+**Montagehinweis:** An allen Schraubklemmverbindungen dieser Box die feindrähtigen Leiterenden vor dem Einsetzen mit passenden Aderendhülsen vercrimpen. Für Hülsenlänge, zulässigen Querschnitt und Anzugsmoment gelten die Angaben des jeweiligen Klemmenherstellers.
+
 ## ESP32-Interfaceplatine
 
 | Position | Stück | Bestückung |
