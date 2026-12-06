@@ -109,5 +109,6 @@ Für die Bestellung gelten die Stückzahlen dieser Tabelle. Der EasyEDA-Export z
 
 | Teil | Stück pro Box | Auswahl und Einbau |
 |---|---:|---|
+| LED-Einbauclip aus Kunststoff, schwarz, für Ø 5 mm LEDs | 2 | Je ein Halter für LED1 (blau) und LED2 (grün). Deckelbohrung je Ø 7,8 mm. Im Aufbau verwendet: [Lyeteung, Variante „5 mm Kunststoff – A“](https://www.amazon.de/dp/B0B74CZSF5). Die 150er-Packung dient als Größenbeispiel. Bei anderen Haltern auf das passende Einbaumaß achten. |
 | Messing-Gewindeeinsatz zum Einpressen, M3 × 5 mm | 14 | 4 je Netzteil- und Interfaceplatine, 4 für die Deckelschrauben im Unterteil, 2 für die LED-Platine im Deckel. Alle Aufnahmen haben im STEP-Modell Ø 5,0 mm. Tiefe an den Platinen 5,0 mm, an den Deckelschrauben 5,2 mm. Hersteller und Bezugsquelle frei wählen. Die empfohlene Aufnahmebohrung des Einsatzes mit dem gedruckten Teil abgleichen. |
 | Kabelverschraubung für Netz- und Busleitung | 2 | Je eine pro Leitung. Beide Durchführungen im Unterteil haben Ø 16,2 mm. Beispiel: Hensel AKM 16, M16 × 1,5, für runde Leitungen von Ø 5–10 mm. Bei der flachen Busleitung einen zur Kabelkontur passenden Dichteinsatz wählen. Gleichwertige Ausführungen und Bezugsquelle frei wählbar. [Herstellerangaben](https://www.hensel-electric.de/de-de/produkt/24164/AKM-16) |
