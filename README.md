@@ -14,6 +14,8 @@ Bleibt ein Tor fünf Minuten offen, erhalten beide eingerichteten iPhones eine M
 - Eine Interfaceplatine trägt den ESP32 und das RS485-Modul für den Anschluss an den Antrieb.
 - Eine LED-Platine im Deckel zeigt den Versorgungszustand an.
 
+**Platinenbezug:** Alle drei unbestückten Leiterplatten (Netzteil, ESP32-Interface und LED-Anzeige) sind auf Anfrage bei Mario Andres erhältlich. Die Stückliste enthält die Bauteile für die Selbstbestückung.
+
 Die folgenden Unterlagen beschreiben die überarbeitete Beschriftung der Netzteil- und Interfaceplatine in Revision 1.2. Die im Gerber-Viewer kontrollierten Messpads der Interfaceplatine gehören zu dieser Revision.
 
 [Stückliste und Bestückungshinweise](BESTUECKUNG.md)
