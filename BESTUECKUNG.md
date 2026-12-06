@@ -30,6 +30,10 @@ Wer bereits eine passende Crimpzange besitzt, braucht nur die fehlenden Hülseng
 
 ## ESP32-Interfaceplatine
 
+![ESP32-Interface Rev. 1.2 mit aufgestecktem ESP32 und RS485-Modul](bilder/esp32-interface-3d.webp)
+
+Der rechts neben dem RS485-Modul dargestellte Widerstand R3 (120 Ω, DNP) bleibt beim erprobten Aufbau frei. J3 führt zur blauen LED1 im Deckel, auch wenn am Stecker im Bild „LED gn“ steht.
+
 | Position | Stück | Bestückung |
 |---|---:|---|
 | U1 | 1 | ESP32 DevKit V1, 30 Pins, Ausführung mit USB-C |
@@ -56,6 +60,10 @@ Bei steckbarer Montage von U1 und U2 kommen passende Buchsenleisten hinzu. Stift
 TP1 ist der gemeinsame Massebezug. Die Messpunkte sind blanke Pads auf der Oberseite.
 
 ## Netzteilplatine
+
+![Netzteilplatine Rev. 1.2 mit Netzteilmodul, Netzklemme J3 und Sicherungshalter F1](bilder/netzteil-3d.webp)
+
+Die Ansicht zeigt F1 als leeren Halter. Zur Bestückung gehört der in der Tabelle aufgeführte Sicherungseinsatz.
 
 | Position | Stück | Bestückung laut Layout Rev. 1.2 |
 |---|---:|---|
@@ -92,6 +100,10 @@ Die LCSC-Links führen zum jeweiligen Typ. Neu recherchierte Typen sind Bestück
 | Netzteil J5 | Stiftleiste, 1 × 4, Raster 2,54 mm | XYECONN · [C54110161](https://www.lcsc.com/product-detail/C54110161.html) |
 
 ## Anzeigeplatine im Deckel
+
+![LED-Anzeige Rev. 1.1 mit blauer und grüner LED sowie zwei freien Reserveplätzen](bilder/led-anzeige-3d.webp)
+
+LED1 (blau) und LED2 (grün) werden bestückt. Die beiden rechten Plätze LED3 und LED4 bleiben für spätere Funktionen frei.
 
 **Von den vier LED-Plätzen nur LED1 und LED2 bestücken. LED3 und LED4 bleiben für spätere Funktionen frei.**
 
