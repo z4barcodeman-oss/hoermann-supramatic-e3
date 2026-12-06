@@ -2,6 +2,8 @@
 
 Arbeitsstand für Revision 1.2 von Interface- und Netzteilplatine. Werte und Bezeichnungen beziehen sich jeweils auf die angegebene Platine. Grundlage sind die beiden EasyEDA-PCB-Exporte vom 06.12.2026. Die Mengen geben die bestückten Teile pro Box an.
 
+**Die Bezugsquellen sind Beispiele.** Die Liste enthält Bezugsquellen aus dem Projekt und ergänzend recherchierte Artikel. Wer die Box nachbaut, entscheidet selbst, welches passende Bauteil er bei welchem Anbieter kauft. Bei Alternativen bitte die elektrischen Daten, das Anschlussbild und die Einbaumaße mit der jeweiligen Position vergleichen.
+
 ## ESP32-Interfaceplatine
 
 | Position | Stück | Bestückung |
