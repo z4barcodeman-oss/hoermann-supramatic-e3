@@ -2,6 +2,8 @@
 
 [Deutsch](README.md)
 
+> **Experience required.** This project is intended for experienced electronics builders. You should be able to read a wiring diagram, solder through-hole components, check pin assignments and polarity, and use a multimeter to trace faults on the low-voltage side. Work on the 230 V mains section requires a qualified electrical professional.
+
 One ESP32 box per door provides open, stop and close controls alongside the original pushbutton and remotes. The project is in use on two SupraMatic E3 sectional doors. Each dashboard shows the door state, with green for closed and red for open. A separate diagnostic indicates receipt of a valid bus telegram. Wi-Fi can already be connected while the opener is still silent.
 
 In the original installation, both iPhones receive the door name after five minutes open. Closing is manual. Remote access uses Nabu Casa.
