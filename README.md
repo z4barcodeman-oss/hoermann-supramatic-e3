@@ -21,3 +21,5 @@ Die folgenden Unterlagen beschreiben die überarbeitete Beschriftung der Netztei
 [Stückliste und Bestückungshinweise](BESTUECKUNG.md)
 
 [Gehäuse für den 3D-Druck (STL und STEP)](gehaeuse/)
+
+[Verdrahtungsplan der Box · Wiring diagram (English, PDF)](dokumentation/Hoermann_Box_Wiring_EN.pdf)
