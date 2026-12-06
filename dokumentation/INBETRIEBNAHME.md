@@ -1,6 +1,8 @@
 # Eine SupraMatic-E3-Box in Betrieb nehmen
 
-Diese Anleitung führt vom neuen ESP32 bis zur ersten Bedienung in Home Assistant. Sie bezieht sich auf das 30-polige USB-C-DevKit, das RS485-Modul HW-0519 und die englischen Entitätsnamen der [ESPHome-Vorlage](../esphome/garage-door.yaml).
+**Nachbau und Inbetriebnahme erfolgen in eigener Verantwortung. Als Autor übernehme ich keine Garantie für die Funktion des jeweiligen Nachbaus.**
+
+Diese Anleitung führt vom neuen ESP32 bis zur ersten Bedienung in Home Assistant. Sie bezieht sich auf das USB-C-DevKit mit insgesamt 30 Pins (2 × 15), das RS485-Modul HW-0519 und die englischen Entitätsnamen der [ESPHome-Vorlage](../esphome/garage-door.yaml).
 
 ## 1. ESP32 am Arbeitsplatz programmieren
 

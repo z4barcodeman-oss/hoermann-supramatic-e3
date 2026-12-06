@@ -8,6 +8,7 @@ Arbeitsstand für Revision 1.2 von Interface- und Netzteilplatine. Werte und Bez
 
 | Material | Bedarf | Auswahl |
 |---|---|---|
+| 5-V-Verbindung von Netzteil J4 zu Interface J1 | 2 konfektionierte Kabelenden für 1 Verbindung | Zweipolig, XH, Raster 2,50 mm. Beide Leitungen auf Einbaulänge kürzen, +5 V mit +5 V und GND mit GND verlöten und die beiden Lötstellen einzeln isolieren. Vor dem Einstecken die Zuordnung an beiden Steckern auf Durchgang prüfen. [VUNIVERSUM, 2er-Set mit 15-cm-Leitungen, 24 AWG](https://www.amazon.de/dp/B07PHL7D8N) |
 | Hörmann-Systemleitung, 6-adrig, mit Systemstecker | 1 Leitungsabschnitt mit einem Systemstecker pro Tor | Länge passend zum Leitungsweg zwischen Antrieb und Box wählen. Bezugsbeispiel für die beidseitig konfektionierte 2-m-Ausführung: [Tor7, Art.-Nr. 637935](https://www.tor7.de/hoermann-systemleitung-mit-systemsteckern-6-adrig?number=637935). |
 | Aderendhülsen | 1 pro feindrähtigem Leiterende an einer Schraubklemme | Hülse passend zum Leiterquerschnitt und zur jeweiligen Klemme auswählen. Empfohlenes Sortiment für den Einstieg: [Gorffy, 1.300 isolierte Aderendhülsen für 0,5–10 mm²](https://www.amazon.de/dp/B0C4P4SNLM). Für Adern unter 0,5 mm² passende kleinere Hülsen separat auswählen. |
 
@@ -87,7 +88,8 @@ Die LCSC-Links führen zum jeweiligen Typ. Neu recherchierte Typen sind Bestück
 | Interface R3 | 120 Ω, DNP, Bestellmenge 0 | Der CSV-Export fasst R3 und R2 unter 2,2 kΩ zusammen. Für die Interfaceplatine wird ein einziger 2,2-kΩ-Widerstand benötigt. |
 | Interface C1 und Netzteil C4 | Je 100 nF, radial, Raster 5,08 mm | Vorschlag FH CT4-0805B104K500F3, X7R, 50 V · [C385200](https://www.lcsc.com/product-detail/C385200.html). Footprintkörper 4,5 × 3,5 mm und Drahtmaß vor Bestellung abgleichen. |
 | Interface C2 und Netzteil C3 | Je 100 µF, radial, Ø 5 mm, Raster 2,54 mm laut CAD | Exakten Elko anhand von Typ, Spannungsfestigkeit, Bauhöhe und Anschlussabstand ergänzen. |
-| Interface U1 und U2 | 30-poliges USB-C-DevKit und HW-0519 | Eigene Modul-Footprints. Bezugsnummern der getesteten Varianten offen. |
+| Interface U1 | ESP-WROOM-32-Entwicklungsboard mit USB-C und CP2102, **30 Pins insgesamt (2 × 15)** | Ein Board pro Box. Bei anderen Anbietern Pinbelegung und Abstand der beiden Stiftreihen mit der Interfaceplatine abgleichen. [Heemol, verwendetes 3er-Set](https://www.amazon.de/dp/B0DBDNPZBY) |
+| Interface U2 | RS485-Modul HW-0519 | Bezugsnummer der getesteten Variante offen. |
 | Interface U3 | AOI4185, TO-251A, bedrahtet | AOS · [C7214578](https://www.lcsc.com/product-detail/C7214578.html) |
 | Interface J1 | Zweipoliger XH-Anschluss | CSV nennt C9900003929. Bauform und Gegenstecker am Muster prüfen. |
 | Interface J2 | KF301-5.0-3P, Raster 5,00 mm | KEFA · [C474882](https://www.lcsc.com/product-detail/C474882.html) |
@@ -109,11 +111,13 @@ LED1 (blau) und LED2 (grün) werden bestückt. Die beiden rechten Plätze LED3 u
 
 | Position | Stück pro Box | Bauteil und Funktion |
 |---|---:|---|
-| LED1 | 1 | Blau, 5 mm, bedrahtet. Zeigt die Versorgung des ESP32 an. Der Export enthält keine Bestellnummer. |
+| LED1 | 1 | Blau, 5 mm, bedrahtet. Zeigt die Versorgung des ESP32 an. Bezugsbeispiel für LED1 und LED2 siehe unten. |
 | LED2 | 1 | Grün, 5 mm, bedrahtet. Zeigt die Netzteilversorgung an. Laut EasyEDA-Export Everlight 333-2SYGD/S530-E2, LCSC C88163. |
 | LED3 | 0 | Reserveplatz für eine spätere Funktion, DNP. |
 | LED4 | 0 | Reserveplatz für eine spätere Funktion, DNP. |
 | J1 | 1 | Sechspoliger Anschluss, Leiterplattenraster 2,54 mm laut Footprint. |
+
+Im Aufbau stammen LED1 und LED2 aus dem [Eclipzion-Sortiment mit bedrahteten 5-mm-Rundkopf-LEDs](https://www.amazon.de/dp/B0HL7P6VS1). Pro Box werden eine blaue und eine grüne LED benötigt.
 
 Für die Bestellung gelten die Stückzahlen dieser Tabelle. Der EasyEDA-Export zählt auch die beiden Reserveplätze mit.
 
@@ -124,3 +128,5 @@ Für die Bestellung gelten die Stückzahlen dieser Tabelle. Der EasyEDA-Export z
 | LED-Einbauclip aus Kunststoff, schwarz, für Ø 5 mm LEDs | 2 | Je ein Halter für LED1 (blau) und LED2 (grün). Deckelbohrung je Ø 7,8 mm. Im Aufbau verwendet: [Lyeteung, Variante „5 mm Kunststoff – A“](https://www.amazon.de/dp/B0B74CZSF5). Die 150er-Packung dient als Größenbeispiel. Bei anderen Haltern auf das passende Einbaumaß achten. |
 | Messing-Gewindeeinsatz zum Einpressen, M3 × 5 mm | 14 | 4 je Netzteil- und Interfaceplatine, 4 für die Deckelschrauben im Unterteil, 2 für die LED-Platine im Deckel. Alle Aufnahmen haben im STEP-Modell Ø 5,0 mm. Tiefe an den Platinen 5,0 mm, an den Deckelschrauben 5,2 mm. Hersteller und Bezugsquelle frei wählen. Die empfohlene Aufnahmebohrung des Einsatzes mit dem gedruckten Teil abgleichen. |
 | Kabelverschraubung für Netz- und Busleitung | 2 | Je eine pro Leitung. Beide Durchführungen im Unterteil haben Ø 16,2 mm. Beispiel: Hensel AKM 16, M16 × 1,5, für runde Leitungen von Ø 5–10 mm. Bei der flachen Busleitung einen zur Kabelkontur passenden Dichteinsatz wählen. Gleichwertige Ausführungen und Bezugsquelle frei wählbar. [Herstellerangaben](https://www.hensel-electric.de/de-de/produkt/24164/AKM-16) |
+| EPDM-Vollgummi-Rundschnur, Ø 3 mm, ca. 60 Shore A | 1 Ring | Rundschnur in die Nut zwischen Deckel und Unterteil einlegen und auf die Länge des Nutverlaufs zuschneiden. [HSF, Rundschnur als Meterware, 10-m-Packung](https://www.amazon.de/dp/B07KN5Z585) |
+| Klebstoff für EPDM | Für 1 Stoßstelle | Die beiden Schnittflächen der Rundschnur mit dem Gel zu einem geschlossenen Ring verkleben. [PROCREA Sekundenkleber-Gel „Gummi & EPDM“](https://www.amazon.de/dp/B0GQZPLNKB) |
