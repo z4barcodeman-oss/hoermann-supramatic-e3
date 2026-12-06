@@ -17,3 +17,5 @@ Bleibt ein Tor fünf Minuten offen, erhalten beide eingerichteten iPhones eine M
 Die folgenden Unterlagen beschreiben die überarbeitete Beschriftung der Netzteil- und Interfaceplatine in Revision 1.2. Die im Gerber-Viewer kontrollierten Messpads der Interfaceplatine gehören zu dieser Revision.
 
 [Stückliste und Bestückungshinweise](BESTUECKUNG.md)
+
+[Gehäuse für den 3D-Druck (STL und STEP)](gehaeuse/)

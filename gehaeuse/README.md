@@ -1,0 +1,10 @@
+# Gehäuse der Garagentorbox
+
+| Bauteil | Für den Slicer | Zur Bearbeitung im CAD | Außenmaße einschließlich Überständen |
+|---|---|---|---|
+| Deckel | [STL](Gehaeuse_Deckel.stl) | [STEP](Gehaeuse_Deckel.step) | 240 × 102 × 25 mm |
+| Unterteil | [STL](Gehaeuse_Unterteil.stl) | [STEP](Gehaeuse_Unterteil.step) | 240 × 142 × 40 mm |
+
+Die STL-Dateien in Millimetern mit 100 % Skalierung importieren. Die Maße in der Tabelle geben die gesamte Ausdehnung des jeweiligen STL-Modells an. Beim Unterteil zählen die Befestigungslaschen mit.
+
+Das Projektgehäuse wurde im MJF-Verfahren gefertigt. Die Passung bei FDM-Druck ist noch offen. Für einen Probedruck lassen sich die Aufnahmen für Gewindeeinsätze und LED-Fassungen im Slicer als kleine Ausschnitte drucken. Vor der Bestückung den Sitz des Deckels auf dem Unterteil prüfen.
