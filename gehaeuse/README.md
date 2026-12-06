@@ -1,5 +1,7 @@
 # Gehäuse der Garagentorbox
 
+[English](README_EN.md)
+
 | Bauteil | Für den Slicer | Zur Bearbeitung im CAD | Außenmaße einschließlich Überständen |
 |---|---|---|---|
 | Deckel | [STL](Gehaeuse_Deckel.stl) | [STEP](Gehaeuse_Deckel.step) | 240 × 102 × 25 mm |

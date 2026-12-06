@@ -1,0 +1,69 @@
+# Parts and assembly per garage door box
+
+[Deutsch](BESTUECKUNG.md) · [Commissioning and bus fault precautions](dokumentation/COMMISSIONING_EN.md)
+
+Quantities refer to one assembled box. Reference designators are local to each board. The interface and power boards are revision 1.2, the lid LED board revision 1.1. The parts lists use the EasyEDA exports of 6 December 2026. Supplier links are examples. Check electrical ratings, pin assignments and mounting dimensions when selecting alternatives.
+
+## Wiring materials and tools
+
+- **5 V harness, power J4 to interface J1:** Use two prewired two-pin XH connectors, 2.50 mm pitch. Cut both leads to fit, solder +5 V to +5 V and ground to ground, insulate each joint separately and check continuity end to end before plugging in. [VUNIVERSUM two-pack, 15 cm, 24 AWG](https://www.amazon.de/dp/B07PHL7D8N)
+- **Opener bus cable:** One six-core Hörmann system lead with one system plug per door. Choose the length to suit the installation. For two doors, the builder cut one double-ended 2 m cable in half, yielding two leads of about 1 m each with free ends for J2. [Tor7, item 637935](https://www.tor7.de/hoermann-systemleitung-mit-systemsteckern-6-adrig?number=637935)
+- **Ferrules:** Crimp one ferrule onto each fine-stranded wire end entering a screw terminal. Select by actual conductor size and terminal specifications, including length and tightening torque. The builder used white E0508 (0.5 mm², 8 mm) on bus J2 and brown E7508 (0.75 mm², 8 mm) on mains J3. Collar colours refer to that assortment. For wires below 0.5 mm² obtain the corresponding smaller size. [Gorffy insulated ferrules, 0.5–10 mm²](https://www.amazon.de/dp/B0C4P4SNLM)
+- **Ferrule crimper:** The self-adjusting PERSEUS square crimper covers 0.25–10 mm². If you already own a suitable tool, buy only the ferrules you need. A combined kit may cost less if buying both. [Crimper](https://www.amazon.de/dp/B0BD5FMG57) · [Kit with 1,800 ferrules](https://www.amazon.de/dp/B07R6T4H7W)
+
+## ESP32 interface board
+
+![ESP32 interface with DevKit and RS485 module](bilder/esp32-interface-3d.webp)
+
+| Ref. | Qty | Part and purchasing notes |
+|---|---:|---|
+| U1 | 1 | ESP-WROOM-32 DevKit V1, USB-C and CP2102, **30 pins total (2 × 15)**. Check pinout and row spacing on alternatives. [Heemol three-pack used in the project](https://www.amazon.de/dp/B0DBDNPZBY) |
+| U2 | 1 | HW-0519 automatic-direction TTL/RS485 module, operated at 3.3 V. Exact supplier reference pending. For removable U1/U2, add sockets matching the module pitch and row spacing. |
+| U3 | 1 | AOI4185 P-channel MOSFET, through-hole TO-251A. [AOS C7214578](https://www.lcsc.com/product-detail/C7214578.html) |
+| R1 | 1 | 10 kΩ axial, 1%, 0.25 W, 7.62 mm pitch. [Yageo MFR-25FBF52-10K](https://www.lcsc.com/product-detail/C1519255.html) |
+| R2 | 1 | 2.2 kΩ series resistor for the blue LED, axial, 1%, 0.25 W, 7.62 mm pitch. [Yageo MFR-25FTE52-2K2](https://www.lcsc.com/product-detail/C172997.html) |
+| R3 | 0 | 120 Ω across A+ and B−. Leave empty (DNP), although the rendering shows a resistor. The CSV groups R3 with R2 in error. Order one 2.2 kΩ resistor for this board. |
+| C1 | 1 | 100 nF radial, 5.08 mm pitch. Suggested X7R, 50 V. Check 4.5 × 3.5 mm body and lead dimensions. [FH CT4-0805B104K500F3](https://www.lcsc.com/product-detail/C385200.html) |
+| C2 | 1 | 100 µF polarised electrolytic. Observe +. CAD footprint Ø 5 mm, pitch 2.54 mm. Confirm exact part, voltage rating, height and lead spacing. |
+| J1 | 1 | Two-pin power input, schematic XH-2P-2.54. Export lists C9900003929. Check mating connector against sample. |
+| J2 | 1 | Three-pin bus terminal, KF301-5.0-3P, pitch 5.00 mm. [KEFA C474882](https://www.lcsc.com/product-detail/C474882.html) |
+| J3 | 1 | Two-pin LED connector, 2.54 mm. Pin 1 feeds blue LED1 anode via R2, pin 2 is ground. Rendering reads “LED gn”. Export part is a female header. Match header type to cable. [C49661](https://www.lcsc.com/product-detail/C49661.html) |
+
+**Test pads:** Use TP1 as ground. TP2 at C2 positive is the ESP32 supply after U3 (about 5 V). TP3 at RS485 VCC should read about 3.3 V. All three are exposed top-side pads.
+
+## Power supply board
+
+![Power board with mains terminal and empty fuse holder](bilder/netzteil-3d.webp)
+
+| Ref. | Qty | Part and assembly notes |
+|---|---:|---|
+| U4 | 1 | Mean Well IRM-10-5, 5 V output. [C2857903](https://www.lcsc.com/product-detail/C2857903.html) |
+| F1 | 1 holder + 1 fuse | ESKA 508.000 holder, Conrad 1367476. Obtain fuse separately. Board marking T 1 A, 250 V AC, 5 × 20 mm. Confirm exact fuse type and breaking capacity. Rendering shows the empty holder. |
+| R1 | 1 | 2.2 kΩ for green LED, previously R20. Same axial type as interface R2. |
+| C3 / C4 | 1 each | C3: 100 µF polarised, observe +, same dimensions as interface C2. C4: 100 nF, same specification as interface C1. |
+| J3 | 1 | Phoenix Contact MKDS 1,5/3-5,08, three positions, 5.08 mm pitch. Clip the centre solder pin before insertion. Fit the outer pins at N and L as marked on the two-pad footprint. [Conrad 743464](https://www.conrad.de/de/p/743464.html) · [Manufacturer drawing, 1715734](https://www.phoenixcontact.com/de-de/produkte/leiterplattenklemme-mkds-15-3-508-1715734) |
+| J4 | 1 | 5 V output, straight two-pin JST XH header, 2.50 mm pitch, article marking 800359. [Conrad 741161](https://www.conrad.de/de/p/741161.html) |
+| J5 | 1 | Four-pin header, 2.54 mm. Pin 3 green LED−, pin 4 +5 V. Pins 1 and 2 unused. [XYECONN C54110161](https://www.lcsc.com/product-detail/C54110161.html) |
+
+## Lid indicator board
+
+![Blue and green LEDs installed, two spare footprints empty](bilder/led-anzeige-3d.webp)
+
+| Ref. | Qty | Part and function |
+|---|---:|---|
+| LED1 | 1 | Blue 5 mm through-hole LED, ESP32 supply indicator. |
+| LED2 | 1 | Green 5 mm through-hole LED, power supply indicator. CAD entry: Everlight 333-2SYGD/S530-E2, LCSC C88163. |
+| LED3 / LED4 | 0 | Reserved for future functions. Leave both empty even though the export counts them. |
+| J1 | 1 | Six-pin header, 2.54 mm PCB pitch. |
+
+One blue and one green LED per lid were taken from this [Eclipzion 5 mm assortment](https://www.amazon.de/dp/B0HL7P6VS1).
+
+## Enclosure hardware
+
+| Item | Qty | Selection and installation |
+|---|---:|---|
+| Black plastic clips for 5 mm LEDs | 2 | One per populated LED. Lid holes Ø 7.8 mm. Check mounting diameter for alternatives. [Lyeteung 5 mm plastic A, example pack of 150](https://www.amazon.de/dp/B0B74CZSF5) |
+| M3 × 5 mm brass inserts | 14 | Four for each main board, four for lid screws in the base and two for the LED board in the lid. STEP sockets Ø 5.0 mm, depth 5.0 mm at boards and 5.2 mm for lid screws. Match the insert manufacturer's recommended bore to the print. |
+| Cable glands | 2 | One each for mains and bus. Base holes Ø 16.2 mm. Example Hensel AKM 16, M16 × 1.5, for round cables Ø 5–10 mm. Use a sealing insert matching the flat bus cable. [Manufacturer](https://www.hensel-electric.de/de-de/produkt/24164/AKM-16) |
+| Solid EPDM cord | 1 ring | Ø 3 mm, approx. 60 Shore A. Fit to the groove between lid and base and cut to length. [HSF, example 10 m pack](https://www.amazon.de/dp/B07KN5Z585) |
+| EPDM adhesive | 1 joint | Bond the two cut faces into a closed ring. [PROCREA rubber and EPDM gel](https://www.amazon.de/dp/B0GQZPLNKB) |

@@ -1,8 +1,14 @@
 # Eine SupraMatic-E3-Box in Betrieb nehmen
 
+[English](COMMISSIONING_EN.md)
+
 **Nachbau und Inbetriebnahme erfolgen in eigener Verantwortung. Als Autor übernehme ich keine Garantie für die Funktion des jeweiligen Nachbaus.**
 
 Diese Anleitung führt vom neuen ESP32 bis zur ersten Bedienung in Home Assistant. Sie bezieht sich auf das USB-C-DevKit mit insgesamt 30 Pins (2 × 15), das RS485-Modul HW-0519 und die englischen Entitätsnamen der [ESPHome-Vorlage](../esphome/garage-door.yaml).
+
+**Vor dem Bustest:** Buskabel nur bei spannungsfreiem Antrieb und spannungsfreier Box stecken oder abziehen. Beim Abziehen während eines Tests zeigte der Antrieb „4“ an und ließ sich anschließend nicht mehr bedienen. Die Ursache wurde nicht eindeutig festgestellt.
+
+**Falls der Antrieb „4“ anzeigt oder auf den örtlichen Taster nicht reagiert:** Fahrversuche beenden. Antrieb und Box spannungsfrei schalten. Steckersitz, die drei benutzten Busadern und die Einzelisolierung der freien Adern anhand der Busbelegung prüfen. Beim dokumentierten Aufbau funktionierte der Antrieb nach ordnungsgemäßer Wiederverdrahtung wieder. Bleibt die Störung bestehen, die Anzeige anhand der Anleitung des konkreten Antriebs prüfen und den Hörmann-Fachbetrieb hinzuziehen. Bis zur Klärung keine weiteren Fahrbefehle senden.
 
 ## 1. ESP32 am Arbeitsplatz programmieren
 
@@ -17,7 +23,7 @@ Unter **Einstellungen → Geräte & Dienste** das entdeckte ESPHome-Gerät konfi
 
 ## 3. Box anschließen und Versorgung prüfen
 
-USB abziehen. Box und Antrieb zum Verdrahten spannungsfrei schalten. Arbeiten am 230-V-Teil gehören in die Hände einer Elektrofachkraft. Das programmierte DevKit einsetzen und Netzteil-, Interface- und Deckelplatine nach dem [Verdrahtungsplan](Hoermann_Box_Wiring_EN.pdf) verbinden. Für den Busanschluss an J2 gilt die [UAP-Pinbelegung](Hoermann_UAP_Bus_Pinout_EN.pdf). Bus-Pin 5 (+24 V) bleibt frei. Die Box erhält ihre 5 V vom eigenen Netzteil.
+USB abziehen. Box und Antrieb zum Verdrahten spannungsfrei schalten. Arbeiten am 230-V-Teil gehören in die Hände einer Elektrofachkraft. Das programmierte DevKit einsetzen und Netzteil-, Interface- und Deckelplatine nach dem [Verdrahtungsplan](Hoermann_Box_Wiring_DE.pdf) verbinden. Der LED-Anschluss H1-LED im Originalplan entspricht J3 auf Interface-Rev. 1.2 (Pin 1 Plus, Pin 2 Minus). Für den Busanschluss an J2 gilt die [UAP-Pinbelegung](Hoermann_UAP_Bus_Pinout_DE.pdf). Bus-Pin 5 (+24 V) bleibt frei. Die Box erhält ihre 5 V vom eigenen Netzteil.
 
 Bei berührungssicher abgedecktem Netzteil die Versorgung an den Messpads der **Interfaceplatine** prüfen. TP1 ist der gemeinsame Massebezug.
 
@@ -33,6 +39,8 @@ Bei berührungssicher abgedecktem Netzteil die Versorgung an den Messpads der **
 3. Bei freiem, einsehbarem Torbereich über **Door Control** Öffnen, Stoppen und Schließen testen. Anschließend die angezeigte Endlage mit dem Tor vergleichen und **Opener Fault** prüfen.
 
 **Wenn der ESP32 erreichbar ist, aber kein gültiges Telegramm ankommt:** Zuerst die 3,3-V-Versorgung des HW-0519 kontrollieren. Danach bei spannungsfreiem Aufbau J2 und die Busleitung anhand der Pinnummern auf A+, B− und GND prüfen. R3 bleibt beim erprobten Aufbau unbestückt. [Bestückung und Messpunkte](../BESTUECKUNG.md)
+
+In der englischen Gerätevorlage bedeutet **ESP32 Connection** „ESP32-Verbindung“, **Wi-Fi Signal Strength** „WLAN-Signalstärke“, **Valid Bus Telegram** „Gültiges Bustelegramm“, **Door Status** „Torzustand“, **Door Control** „Torsteuerung“ und **Opener Fault** „Antriebsstörung“.
 
 ## Optional: eine Bedienkarte fürs Dashboard
 

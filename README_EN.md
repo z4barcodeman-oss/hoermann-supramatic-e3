@@ -1,0 +1,19 @@
+# Control a Hörmann SupraMatic E3 with Home Assistant
+
+[Deutsch](README.md)
+
+One ESP32 box per door provides open, stop and close controls alongside the original pushbutton and remotes. The project is in use on two SupraMatic E3 sectional doors. Each dashboard shows the door state, with green for closed and red for open. A separate diagnostic indicates receipt of a valid bus telegram. Wi-Fi can already be connected while the opener is still silent.
+
+In the original installation, both iPhones receive the door name after five minutes open. Closing is manual. Remote access uses Nabu Casa.
+
+Each box contains a 5 V power board, an ESP32/RS485 interface and a lid-mounted indicator board. All three bare PCBs are available from Mario Andres on request. The power and interface boards are revision 1.2, including the updated labels and the interface test pads checked in the Gerber viewer.
+
+**Before the first bus test, read the reported fault 4 and loss of local control in the [commissioning guide](dokumentation/COMMISSIONING_EN.md).**
+
+- [Parts, assembly, suppliers and 3D views](ASSEMBLY_EN.md)
+- [Printable enclosure and editable CAD](gehaeuse/README_EN.md)
+- [Box wiring diagram (PDF)](dokumentation/Hoermann_Box_Wiring_EN.pdf)
+- [UAP connector pinout (PDF)](dokumentation/Hoermann_UAP_Bus_Pinout_EN.pdf)
+- [Single-door ESPHome configuration](esphome/garage-door.yaml)
+
+Set `wifi_ssid`, `wifi_password`, `garage_api_key` and `garage_fallback_password` locally. For another door, choose distinct node, display and fallback hotspot names and separate device credentials. After pairing, verify ESP32 connectivity, valid bus reception and the actual door position as described in the commissioning guide.
