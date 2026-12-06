@@ -22,6 +22,8 @@ Im Projektaufbau wurden folgende Hülsen verwendet. Die Kappenfarben beziehen si
 
 Beim Nachbau die Hülse nach dem tatsächlichen Aderquerschnitt und den Angaben der Schraubklemme auswählen. Die Kappenfarbe kann je nach Sortiment abweichen.
 
+**Werkzeug für Aderendhülsen:** Eine Crimpzange für die verwendeten Hülsenquerschnitte wird für die Montage benötigt. Wer keine passende Zange besitzt, kann beispielsweise die [BAURIX PERSEUS](https://www.amazon.de/dp/B0BD5FMG57) verwenden. Sie ist selbsteinstellend und hat eine Vierkantpressung für 0,25–10 mm². Der Bereich umfasst die hier verwendeten Hülsen mit 0,5 und 0,75 mm².
+
 **Montagehinweis:** An allen Schraubklemmverbindungen dieser Box die feindrähtigen Leiterenden vor dem Einsetzen mit passenden Aderendhülsen vercrimpen. Für Hülsenlänge, zulässigen Querschnitt und Anzugsmoment gelten die Angaben des jeweiligen Klemmenherstellers.
 
 ## ESP32-Interfaceplatine
