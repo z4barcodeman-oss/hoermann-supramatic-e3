@@ -31,6 +31,8 @@ Quantities refer to one assembled box. Reference designators are local to each b
 
 For a removable 30-pin ESP32 (U1), use **two straight single-row female headers with 15 contacts each and a 2.54 mm pitch** per box. Ready-made 1×15 headers are available. Longer cuttable socket strips can also be trimmed to 15 usable contacts each. Trim breakaway male headers to the pin count of the corresponding connector. Check fit and alignment with the mating part before soldering. For U2, check the pitch of both rows on the module. [Example 1×15 socket strip](https://www.esto.de/detail/index/sArticle/3638/number/72829)
 
+**HW-0519 RS485 module (U2):** The tested build uses two lengths of the same 2.54 mm female header strip on the interface board. Keep four adjacent contacts on the TTL side for VCC, TXD, RXD and GND. On the bus side, cut a five-position strip and pull the metal contacts out of positions 2 and 4 before soldering. Positions 1, 3 and 5 then match the 5.08 mm pitch of A+, B− and GND. Align both strips with the module and the PCB markings before soldering.
+
 **Test pads:** Use TP1 as ground. TP2 at C2 positive is the ESP32 supply after U3 (about 5 V). TP3 at RS485 VCC should read about 3.3 V. All three are exposed top-side pads.
 
 ## Power supply board
