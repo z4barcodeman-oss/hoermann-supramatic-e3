@@ -61,8 +61,8 @@ Die LCSC-Links führen zum jeweiligen Typ. Neu recherchierte Typen sind Bestück
 | Netzteil U4 | IRM-10-5 | Mean Well · [C2857903](https://www.lcsc.com/product-detail/C2857903.html) |
 | Netzteil F1, Halter | ESKA 508.000 für 5 × 20 mm | Conrad 1367476 |
 | Netzteil F1, Einsatz | 1 × T 1 A, 250 V AC, 5 × 20 mm gemäß Aufdruck | Separat zum Halter beschaffen. Genaue Ausführung und Ausschaltvermögen anhand des eingesetzten Sicherungstyps ergänzen. |
-| Netzteil J3 | Netzanschluss, äußere Positionen L und N | Export nennt C2974925 / Phoenix Contact 1715857. Der Footprint trägt den Zusatz 2PAD. Der [Hersteller](https://www.phoenixcontact.com/de-de/produkte/leiterplattenklemme-mkds-15-3-508-bd1-3-1715857) beschreibt drei Positionen mit je einem Lötpin. Vor Bestellung Lochbild und tatsächlich verwendete Klemme vergleichen. |
-| Netzteil J4 | Zweipoliger 5-V-Ausgang | Der Footprint nennt XH, Raster 2,50 mm. Die exportierte [C92151](https://www.lcsc.com/product-detail/C92151.html) ist ein Phoenix-Contact-Stecker mit Raster 5,08 mm. Bestellnummer anhand der bestückten Platine klären. |
+| Netzteil J3 | Phoenix Contact MKDS 1,5/3-5,08, dreipolig, Raster 5,08 mm. Äußere Klemmen für L und N, Mitte elektrisch frei. | Hersteller-Nr. **1715734**, [Conrad 743464](https://www.conrad.de/de/p/743464.html). Die Klemme hat drei Lötpins, der PCB-Footprint heißt `2PAD`. Die mechanische Aufnahme des mittleren Pins an Rev. 1.2 ist noch zu klären. [Herstellerzeichnung und Daten](https://www.phoenixcontact.com/de-de/produkte/leiterplattenklemme-mkds-15-3-508-1715734) |
+| Netzteil J4 | JST XH, gerade Stiftleiste, 2-polig, Raster 2,50 mm, für den 5-V-Ausgang | [Conrad 741161](https://www.conrad.de/de/p/741161.html), Artikelkennzeichnung 800359. |
 | Netzteil J5 | Stiftleiste, 1 × 4, Raster 2,54 mm | XYECONN · [C54110161](https://www.lcsc.com/product-detail/C54110161.html) |
 
 ## Anzeigeplatine im Deckel
