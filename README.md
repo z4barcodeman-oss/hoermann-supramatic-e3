@@ -23,3 +23,5 @@ Die folgenden Unterlagen beschreiben die überarbeitete Beschriftung der Netztei
 [Gehäuse für den 3D-Druck (STL und STEP)](gehaeuse/)
 
 [Verdrahtungsplan der Box · Wiring diagram (English, PDF)](dokumentation/Hoermann_Box_Wiring_EN.pdf)
+
+[Hörmann-Busbelegung · UAP bus pinout (English, PDF)](dokumentation/Hoermann_UAP_Bus_Pinout_EN.pdf)
