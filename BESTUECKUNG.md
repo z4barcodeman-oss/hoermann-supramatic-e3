@@ -78,3 +78,10 @@ Die LCSC-Links führen zum jeweiligen Typ. Neu recherchierte Typen sind Bestück
 | J1 | 1 | Sechspoliger Anschluss, Leiterplattenraster 2,54 mm laut Footprint. |
 
 Für die Bestellung gelten die Stückzahlen dieser Tabelle. Der EasyEDA-Export zählt auch die beiden Reserveplätze mit.
+
+## Gehäusezubehör
+
+| Teil | Stück pro Box | Auswahl und Einbau |
+|---|---:|---|
+| Messing-Gewindeeinsatz zum Einpressen, M3 × 5 mm | 14 | 4 je Netzteil- und Interfaceplatine, 4 für die Deckelschrauben im Unterteil, 2 für die LED-Platine im Deckel. Alle Aufnahmen haben im STEP-Modell Ø 5,0 mm. Tiefe an den Platinen 5,0 mm, an den Deckelschrauben 5,2 mm. Hersteller und Bezugsquelle frei wählen. Die empfohlene Aufnahmebohrung des Einsatzes mit dem gedruckten Teil abgleichen. |
+| Kabelverschraubung für Netz- und Busleitung | 2 | Je eine pro Leitung. Beide Durchführungen im Unterteil haben Ø 16,2 mm. Beispiel: Hensel AKM 16, M16 × 1,5, für runde Leitungen von Ø 5–10 mm. Bei der flachen Busleitung einen zur Kabelkontur passenden Dichteinsatz wählen. Gleichwertige Ausführungen und Bezugsquelle frei wählbar. [Herstellerangaben](https://www.hensel-electric.de/de-de/produkt/24164/AKM-16) |
