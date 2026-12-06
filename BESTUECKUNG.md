@@ -51,7 +51,7 @@ Der rechts neben dem RS485-Modul dargestellte Widerstand R3 (120 Ω, DNP) bleibt
 | J2 | 1 | Dreipolige Busklemme, im Plan KF301-5.0-3P |
 | J3 | 1 | Zweipoliger LED-Anschluss, Raster 2,54 mm. Pin 1 führt über R2 zur Anode der blauen LED, Pin 2 ist GND. |
 
-Bei steckbarer Montage von U1 und U2 kommen passende Buchsenleisten hinzu. Stiftabstand und Reihenabstand mit den tatsächlich verwendeten Modulen vergleichen.
+Für die steckbare Montage des 30-poligen ESP32 (U1) pro Box **zwei gerade, einreihige Buchsenleisten mit je 15 Kontakten im Raster 2,54 mm** beschaffen. Fertige 1×15-Leisten sind erhältlich. Vorhandene längere, teilbare Buchsenleisten lassen sich ebenfalls auf je 15 nutzbare Kontakte kürzen. Das gilt auch für teilbare Stiftleisten: auf die Kontaktzahl des jeweiligen Anschlusses kürzen. Vor dem Einlöten Sitz und Ausrichtung am Gegenstück prüfen. Bei U2 das Raster beider Anschlussreihen am Modul prüfen. [Bezugsbeispiel für 1×15](https://www.esto.de/detail/index/sArticle/3638/number/72829)
 
 ### Messpunkte
 
