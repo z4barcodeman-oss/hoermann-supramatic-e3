@@ -2,6 +2,8 @@
 
 [Deutsch](INBETRIEBNAHME.md)
 
+> **Experience required.** This project is intended for experienced electronics builders. You should be able to read a wiring diagram, solder through-hole components, check pin assignments and polarity, and use a multimeter to trace faults on the low-voltage side. Work on the 230 V mains section requires a qualified electrical professional.
+
 **Anyone building and commissioning a box does so on their own responsibility. The author gives no guarantee that an individual build will function.**
 
 **Before testing the bus:** Switch off power to both the opener and the box before plugging in or unplugging the bus cable. During one test, unplugging the cable was followed by a “4” on the opener display and loss of door control. The underlying cause was not established.
