@@ -1,0 +1,91 @@
+# For a second door, choose a unique node name and fallback SSID.
+esphome:
+  name: garage-door-1
+  friendly_name: Garage Door 1
+
+esp32:
+  board: esp32dev
+  framework:
+    type: esp-idf
+
+external_components:
+  - source: github://14yannick/hoermann_door
+    components:
+      - uapbridge
+      - uapbridge_esp
+
+uart:
+  id: uart_bus
+  tx_pin: GPIO17
+  rx_pin: GPIO16
+  baud_rate: 19200
+
+uapbridge_esp:
+  id: garage_door_comp
+  uart_id: uart_bus
+  auto_correction: true
+
+logger:
+
+api:
+  encryption:
+    key: !secret garage_api_key
+
+ota:
+  - platform: esphome
+    encryption:
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+  ap:
+    ssid: Garage Door 1 Fallback
+    password: !secret garage_fallback_password
+
+captive_portal:
+
+binary_sensor:
+  - platform: status
+    name: "ESP32 Connection"
+    entity_category: diagnostic
+
+sensor:
+  - platform: wifi_signal
+    name: "Wi-Fi Signal Strength"
+    update_interval: 30s
+    entity_category: diagnostic
+  - platform: uptime
+    type: seconds
+    name: "ESP32 Uptime"
+    update_interval: 60s
+    entity_category: diagnostic
+
+button:
+  - platform: restart
+    name: "Restart ESP32"
+    entity_category: diagnostic
+
+packages:
+  hoermann_e3:
+    cover:
+      - platform: uapbridge
+        name: "Door Control"
+        device_class: garage
+    text_sensor:
+      - platform: uapbridge
+        name: "Door Status"
+    binary_sensor:
+      - platform: uapbridge
+        error_state:
+          name: "Opener Fault"
+          device_class: problem
+        got_valid_broadcast:
+          name: "Valid Bus Telegram"
+          entity_category: diagnostic
+    output:
+      - platform: uapbridge
+        id: opener_light_output
+    light:
+      - platform: uapbridge
+        name: "Opener Light"
+        output: opener_light_output

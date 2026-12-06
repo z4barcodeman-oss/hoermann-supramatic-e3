@@ -25,3 +25,9 @@ Die folgenden Unterlagen beschreiben die überarbeitete Beschriftung der Netztei
 [Verdrahtungsplan der Box · Wiring diagram (English, PDF)](dokumentation/Hoermann_Box_Wiring_EN.pdf)
 
 [Hörmann-Busbelegung · UAP bus pinout (English, PDF)](dokumentation/Hoermann_UAP_Bus_Pinout_EN.pdf)
+
+## ESPHome
+
+[Englische Gerätekonfiguration für ein Tor](esphome/garage-door.yaml). Die Vorlage basiert auf der Konfiguration der laufenden Box. Für einen neuen ESP32 die vier Einträge `wifi_ssid`, `wifi_password`, `garage_api_key` und `garage_fallback_password` in der lokalen ESPHome-`secrets.yaml` hinterlegen. Für den API-Schlüssel einen eigenen, Base64-kodierten 32-Byte-Schlüssel verwenden. Bei einer zweiten Box Gerätenamen, Anzeigenamen und Hotspot-Namen anpassen und eigene Geräteschlüssel verwenden.
+
+Nach dem Einbinden in Home Assistant zuerst **ESP32 Connection**, dann **Valid Bus Telegram** prüfen. Letzteres zeigt, ob die Box ein gültiges Telegramm vom Antrieb empfangen hat. Anschließend **Door Status** mit der tatsächlichen Torstellung vergleichen.
