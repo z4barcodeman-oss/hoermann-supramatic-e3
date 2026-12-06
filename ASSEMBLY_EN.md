@@ -18,7 +18,7 @@ Quantities refer to one assembled box. Reference designators are local to each b
 | Ref. | Qty | Part and purchasing notes |
 |---|---:|---|
 | U1 | 1 | ESP-WROOM-32 DevKit V1, USB-C and CP2102, **30 pins total (2 × 15)**. Check pinout and row spacing on alternatives. [Heemol three-pack used in the project](https://www.amazon.de/dp/B0DBDNPZBY) |
-| U2 | 1 | HW-0519 automatic-direction TTL/RS485 module, operated at 3.3 V. Exact supplier reference pending. For removable U1/U2, add sockets matching the module pitch and row spacing. |
+| U2 | 1 | HW-0519 automatic-direction TTL/RS485 module, operated at 3.3 V. Example supplier: Pawubai, pack of five. [Amazon B0H8S6CWQS](https://www.amazon.de/dp/B0H8S6CWQS). For removable U1/U2, add sockets matching the module pitch and row spacing. |
 | U3 | 1 | AOI4185 P-channel MOSFET, through-hole TO-251A. [AOS C7214578](https://www.lcsc.com/product-detail/C7214578.html) |
 | R1 | 1 | 10 kΩ axial, 1%, 0.25 W, 7.62 mm pitch. [Yageo MFR-25FBF52-10K](https://www.lcsc.com/product-detail/C1519255.html) |
 | R2 | 1 | 2.2 kΩ series resistor for the blue LED, axial, 1%, 0.25 W, 7.62 mm pitch. [Yageo MFR-25FTE52-2K2](https://www.lcsc.com/product-detail/C172997.html) |
@@ -38,7 +38,7 @@ Quantities refer to one assembled box. Reference designators are local to each b
 | Ref. | Qty | Part and assembly notes |
 |---|---:|---|
 | U4 | 1 | Mean Well IRM-10-5, 5 V output. [C2857903](https://www.lcsc.com/product-detail/C2857903.html) |
-| F1 | 1 holder + 1 fuse | ESKA 508.000 holder, Conrad 1367476. Obtain fuse separately. Board marking T 1 A, 250 V AC, 5 × 20 mm. Confirm exact fuse type and breaking capacity. Rendering shows the empty holder. |
+| F1 | 1 holder + 1 fuse | ESKA 508.000 holder with fuse extractor. [Conrad 1367476](https://www.conrad.de/de/p/eska-508-000-508-000-sicherungshalter-mit-ausziehhilfe-passend-fuer-sicherungen-feinsicherung-5-x-20-mm-6-3-a-250-v-1-s-1367476.html). Obtain fuse separately. Board marking T 1 A, 250 V AC, 5 × 20 mm. Confirm exact fuse type and breaking capacity. Rendering shows the empty holder. |
 | R1 | 1 | 2.2 kΩ for green LED, previously R20. Same axial type as interface R2. |
 | C3 / C4 | 1 each | C3: 100 µF polarised, observe +, same dimensions as interface C2. C4: 100 nF, same specification as interface C1. |
 | J3 | 1 | Phoenix Contact MKDS 1,5/3-5,08, three positions, 5.08 mm pitch. Clip the centre solder pin before insertion. Fit the outer pins at N and L as marked on the two-pad footprint. [Conrad 743464](https://www.conrad.de/de/p/743464.html) · [Manufacturer drawing, 1715734](https://www.phoenixcontact.com/de-de/produkte/leiterplattenklemme-mkds-15-3-508-1715734) |
