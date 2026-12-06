@@ -67,4 +67,14 @@ Die LCSC-Links führen zum jeweiligen Typ. Neu recherchierte Typen sind Bestück
 
 ## Anzeigeplatine im Deckel
 
-Für diese Ausführung werden eine blaue LED für die ESP-Versorgung, eine grüne LED für die Netzteilversorgung und der sechspolige Anschluss verwendet. Die gelbe und rote Anzeige waren für eine frühere Spannungsüberwachung vorgesehen. Die endgültigen LED-Bestelltypen und die mechanischen Teile sind noch mit der Bestückungsliste abzugleichen.
+**Von den vier LED-Plätzen nur LED1 und LED2 bestücken. LED3 und LED4 bleiben für spätere Funktionen frei.**
+
+| Position | Stück pro Box | Bauteil und Funktion |
+|---|---:|---|
+| LED1 | 1 | Blau, 5 mm, bedrahtet. Zeigt die Versorgung des ESP32 an. Der Export enthält keine Bestellnummer. |
+| LED2 | 1 | Grün, 5 mm, bedrahtet. Zeigt die Netzteilversorgung an. Laut EasyEDA-Export Everlight 333-2SYGD/S530-E2, LCSC C88163. |
+| LED3 | 0 | Reserveplatz für eine spätere Funktion, DNP. |
+| LED4 | 0 | Reserveplatz für eine spätere Funktion, DNP. |
+| J1 | 1 | Sechspoliger Anschluss, Leiterplattenraster 2,54 mm laut Footprint. |
+
+Für die Bestellung gelten die Stückzahlen dieser Tabelle. Der EasyEDA-Export zählt auch die beiden Reserveplätze mit.
