@@ -18,7 +18,7 @@ Quantities refer to one assembled box. Reference designators are local to each b
 | Ref. | Qty | Part and purchasing notes |
 |---|---:|---|
 | U1 | 1 | ESP-WROOM-32 DevKit V1, USB-C and CP2102, **30 pins total (2 × 15)**. Check pinout and row spacing on alternatives. [Heemol three-pack used in the project](https://www.amazon.de/dp/B0DBDNPZBY) |
-| U2 | 1 | HW-0519 automatic-direction TTL/RS485 module, operated at 3.3 V. Example supplier: Pawubai, pack of five. [Amazon B0H8S6CWQS](https://www.amazon.de/dp/B0H8S6CWQS). For removable U1/U2, add sockets matching the module pitch and row spacing. |
+| U2 | 1 | HW-0519 automatic-direction TTL/RS485 module, operated at 3.3 V. Example supplier: Pawubai, pack of five. [Amazon B0H8S6CWQS](https://www.amazon.de/dp/B0H8S6CWQS). |
 | U3 | 1 | AOI4185 P-channel MOSFET, through-hole TO-251A. [AOS C7214578](https://www.lcsc.com/product-detail/C7214578.html) |
 | R1 | 1 | 10 kΩ axial, 1%, 0.25 W, 7.62 mm pitch. [Yageo MFR-25FBF52-10K](https://www.lcsc.com/product-detail/C1519255.html) |
 | R2 | 1 | 2.2 kΩ series resistor for the blue LED, axial, 1%, 0.25 W, 7.62 mm pitch. [Yageo MFR-25FTE52-2K2](https://www.lcsc.com/product-detail/C172997.html) |
@@ -28,6 +28,8 @@ Quantities refer to one assembled box. Reference designators are local to each b
 | J1 | 1 | Two-pin power input, schematic XH-2P-2.54. Export lists C9900003929. Check mating connector against sample. |
 | J2 | 1 | Three-pin bus terminal, KF301-5.0-3P, pitch 5.00 mm. [KEFA C474882](https://www.lcsc.com/product-detail/C474882.html) |
 | J3 | 1 | Two-pin LED connector, 2.54 mm. Pin 1 feeds blue LED1 anode via R2, pin 2 is ground. Rendering reads “LED gn”. Export part is a female header. Match header type to cable. [C49661](https://www.lcsc.com/product-detail/C49661.html) |
+
+For a removable 30-pin ESP32 (U1), use **two straight single-row female headers with 15 contacts each and a 2.54 mm pitch** per box. Ready-made 1×15 headers are available. Longer cuttable socket strips can also be trimmed to 15 usable contacts each. Trim breakaway male headers to the pin count of the corresponding connector. Check fit and alignment with the mating part before soldering. For U2, check the pitch of both rows on the module. [Example 1×15 socket strip](https://www.esto.de/detail/index/sArticle/3638/number/72829)
 
 **Test pads:** Use TP1 as ground. TP2 at C2 positive is the ESP32 supply after U3 (about 5 V). TP3 at RS485 VCC should read about 3.3 V. All three are exposed top-side pads.
 
