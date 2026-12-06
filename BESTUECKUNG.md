@@ -13,6 +13,15 @@ Arbeitsstand für Revision 1.2 von Interface- und Netzteilplatine. Werte und Bez
 
 **Beispiel aus dem Aufbau mit zwei Toren:** Eine 2-m-Systemleitung wurde in der Mitte geteilt. So entstanden zwei etwa 1 m lange Anschlussleitungen mit jeweils einem Systemstecker am Antrieb und einem offenen Ende für die Busklemme J2 der Interfaceplatine.
 
+Im Projektaufbau wurden folgende Hülsen verwendet. Die Kappenfarben beziehen sich auf das verwendete Sortiment.
+
+| Anschluss | Hülsentyp | Nennquerschnitt der Hülse | Metallhülsenlänge | Kappenfarbe laut Erbauer |
+|---|---|---:|---:|---|
+| Busleitung an J2 der Interfaceplatine | E0508 | 0,5 mm² | 8 mm | Weiß |
+| 230-V-Netzleitung an J3 der Netzteilplatine | E7508 | 0,75 mm² | 8 mm | Braun |
+
+Beim Nachbau die Hülse nach dem tatsächlichen Aderquerschnitt und den Angaben der Schraubklemme auswählen. Die Kappenfarbe kann je nach Sortiment abweichen.
+
 **Montagehinweis:** An allen Schraubklemmverbindungen dieser Box die feindrähtigen Leiterenden vor dem Einsetzen mit passenden Aderendhülsen vercrimpen. Für Hülsenlänge, zulässigen Querschnitt und Anzugsmoment gelten die Angaben des jeweiligen Klemmenherstellers.
 
 ## ESP32-Interfaceplatine
