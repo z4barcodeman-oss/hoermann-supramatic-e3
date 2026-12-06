@@ -2,6 +2,8 @@
 
 [Deutsch](BESTUECKUNG.md) · [Commissioning and bus fault precautions](dokumentation/COMMISSIONING_EN.md)
 
+> **Experience required.** This project is intended for experienced electronics builders. You should be able to read a wiring diagram, solder through-hole components, check pin assignments and polarity, and use a multimeter to trace faults on the low-voltage side. Work on the 230 V mains section requires a qualified electrical professional.
+
 Quantities refer to one assembled box. Reference designators are local to each board. The interface and power boards are revision 1.2, the lid LED board revision 1.1. The parts lists use the EasyEDA exports of 6 December 2026. Supplier links are examples. Check electrical ratings, pin assignments and mounting dimensions when selecting alternatives.
 
 ## Wiring materials and tools
