@@ -53,7 +53,11 @@ Der rechts neben dem RS485-Modul dargestellte Widerstand R3 (120 Ω, DNP) bleibt
 
 Für die steckbare Montage des 30-poligen ESP32 (U1) pro Box **zwei gerade, einreihige Buchsenleisten mit je 15 Kontakten im Raster 2,54 mm** beschaffen. Fertige 1×15-Leisten sind erhältlich. Vorhandene längere, teilbare Buchsenleisten lassen sich ebenfalls auf je 15 nutzbare Kontakte kürzen. Das gilt auch für teilbare Stiftleisten: auf die Kontaktzahl des jeweiligen Anschlusses kürzen. Vor dem Einlöten Sitz und Ausrichtung am Gegenstück prüfen. Bei U2 das Raster beider Anschlussreihen am Modul prüfen. [Bezugsbeispiel für 1×15](https://www.esto.de/detail/index/sArticle/3638/number/72829)
 
-**RS485-Modul HW-0519 (U2):** Im erprobten Aufbau kommen auf der Interfaceplatine zwei Abschnitte derselben 2,54-mm-Buchsenleiste zum Einsatz. Auf der TTL-Seite bleiben vier benachbarte Kontakte für VCC, TXD, RXD und GND. Für die Busseite einen Abschnitt mit fünf Positionen ablängen und vor dem Einlöten die Metallkontakte an Position 2 und 4 aus dem Kunststoffkörper ziehen. Die drei verbleibenden Kontakte an Position 1, 3 und 5 passen so zum 5,08-mm-Raster für A+, B− und GND. Beide Abschnitte vor dem Löten mit dem Modul und dem Platinenaufdruck ausrichten.
+**RS485-Modul HW-0519 (U2) steckbar montieren**
+
+1. **Stiftleisten am Modul:** Die kurzen Stiftenden durch die Lötaugen des RS485-Moduls stecken und verlöten. Die langen Enden zeigen zur Interfaceplatine und dienen als Steckkontakte.
+2. **Buchsenleisten auf der Interfaceplatine:** Zwei Abschnitte einer 2,54-mm-Buchsenleiste verwenden. Auf der TTL-Seite bleiben alle vier Kontakte für VCC, TXD, RXD und GND erhalten. Auf der Busseite einen Abschnitt mit fünf Positionen ablängen und die Metallkontakte an Position 2 und 4 herausziehen. In Richtung von A+ nach GND ergibt sich die Folge **A+ · frei · B− · frei · GND**. Die drei belegten Kontakte haben damit 5,08 mm Abstand.
+3. Die Buchsenleisten am Platinenaufdruck ausrichten und einlöten. Das Modul mit den langen Stiftenden in die zugehörigen Buchsen stecken.
 
 ### Messpunkte
 
