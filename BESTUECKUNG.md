@@ -38,7 +38,7 @@ TP1 ist der gemeinsame Massebezug. Die Messpunkte sind blanke Pads auf der Obers
 | R1 | 1 | 2,2 kΩ für die grüne LED, auf früheren Unterlagen als R20 bezeichnet |
 | C3 | 1 | 100 µF, gepolt |
 | C4 | 1 | 100 nF |
-| J3 | 1 | Dreipolige Netzklemme, mittlere Position frei |
+| J3 | 1 | Dreipolige Netzklemme. **Vor dem Einsetzen den mittleren Lötstift der Klemme abknipsen.** Die beiden äußeren Lötstifte gemäß Platinenaufdruck an N und L einlöten. |
 | J4 | 1 | Zweipoliger 5-V-Ausgang |
 | J5 | 1 | Vierpoliger LED-Anschluss. Pin 3 ist LED− für Grün, Pin 4 ist +5 V. Pins 1 und 2 sind frei. |
 
@@ -61,7 +61,7 @@ Die LCSC-Links führen zum jeweiligen Typ. Neu recherchierte Typen sind Bestück
 | Netzteil U4 | IRM-10-5 | Mean Well · [C2857903](https://www.lcsc.com/product-detail/C2857903.html) |
 | Netzteil F1, Halter | ESKA 508.000 für 5 × 20 mm | Conrad 1367476 |
 | Netzteil F1, Einsatz | 1 × T 1 A, 250 V AC, 5 × 20 mm gemäß Aufdruck | Separat zum Halter beschaffen. Genaue Ausführung und Ausschaltvermögen anhand des eingesetzten Sicherungstyps ergänzen. |
-| Netzteil J3 | Phoenix Contact MKDS 1,5/3-5,08, dreipolig, Raster 5,08 mm. Äußere Klemmen für L und N, Mitte elektrisch frei. | Hersteller-Nr. **1715734**, [Conrad 743464](https://www.conrad.de/de/p/743464.html). Die Klemme hat drei Lötpins, der PCB-Footprint heißt `2PAD`. Die mechanische Aufnahme des mittleren Pins an Rev. 1.2 ist noch zu klären. [Herstellerzeichnung und Daten](https://www.phoenixcontact.com/de-de/produkte/leiterplattenklemme-mkds-15-3-508-1715734) |
+| Netzteil J3 | Phoenix Contact MKDS 1,5/3-5,08, dreipolig, Raster 5,08 mm. Äußere Klemmen für L und N, Mitte elektrisch frei. | Hersteller-Nr. **1715734**, [Conrad 743464](https://www.conrad.de/de/p/743464.html). Der Footprint `2PAD` nimmt die beiden äußeren Lötstifte auf. [Herstellerzeichnung und Daten](https://www.phoenixcontact.com/de-de/produkte/leiterplattenklemme-mkds-15-3-508-1715734) |
 | Netzteil J4 | JST XH, gerade Stiftleiste, 2-polig, Raster 2,50 mm, für den 5-V-Ausgang | [Conrad 741161](https://www.conrad.de/de/p/741161.html), Artikelkennzeichnung 800359. |
 | Netzteil J5 | Stiftleiste, 1 × 4, Raster 2,54 mm | XYECONN · [C54110161](https://www.lcsc.com/product-detail/C54110161.html) |
 
