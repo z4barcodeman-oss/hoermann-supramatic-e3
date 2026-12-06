@@ -8,3 +8,5 @@
 Die STL-Dateien in Millimetern mit 100 % Skalierung importieren. Die Maße in der Tabelle geben die gesamte Ausdehnung des jeweiligen STL-Modells an. Beim Unterteil zählen die Befestigungslaschen mit.
 
 Das Projektgehäuse wurde im MJF-Verfahren gefertigt. Die Passung bei FDM-Druck ist noch offen. Für einen Probedruck lassen sich die Aufnahmen für Gewindeeinsätze und LED-Fassungen im Slicer als kleine Ausschnitte drucken. Vor der Bestückung den Sitz des Deckels auf dem Unterteil prüfen.
+
+Für die Montage sind 14 Messing-Gewindeeinsätze M3 × 5 mm und zwei Kabelverschraubungen vorgesehen. Die Verteilung der Einsätze und die Maße der Aufnahmen stehen in der [Stückliste für das Gehäusezubehör](../BESTUECKUNG.md#gehäusezubehör).
