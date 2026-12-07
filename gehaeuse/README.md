@@ -15,6 +15,12 @@
 
 ![Aufnahmen für Netzteil- und Interfaceplatine, umlaufende Dichtungsnut und seitliche Kabeldurchführungen](../bilder/gehaeuse-unterteil.webp)
 
+**Einbaulage der Platinen**
+
+![Beide Platinen im offenen Gehäuseunterteil](../bilder/gehaeuse-platinen-einbaulage.webp)
+
+Links sitzt die ESP32-Interfaceplatine, rechts die Netzteilplatine. Die Ansicht zeigt die unbestückten Platinen, damit ihre Ausrichtung zu den Kabeldurchführungen erkennbar ist.
+
 Der Deckel hat zwei Öffnungen mit Ø 7,8 mm für die Fassungen von LED1 (blau) und LED2 (grün). LED3 und LED4 sind Reserveplätze auf der Anzeigeplatine.
 
 Die STL-Dateien in Millimetern mit 100 % Skalierung importieren. Die Maße in der Tabelle geben die gesamte Ausdehnung des jeweiligen STL-Modells an. Beim Unterteil zählen die Befestigungslaschen mit.
