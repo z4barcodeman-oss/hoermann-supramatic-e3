@@ -19,7 +19,7 @@
 
 ![Beide Platinen im offenen Gehäuseunterteil](../bilder/gehaeuse-platinen-einbaulage.webp)
 
-Links sitzt die ESP32-Interfaceplatine, rechts die Netzteilplatine. Die Ansicht zeigt die unbestückten Platinen, damit ihre Ausrichtung zu den Kabeldurchführungen erkennbar ist.
+In dieser Draufsicht sitzt links die Netzteilplatine und rechts die ESP32-Interfaceplatine. Die Ansicht zeigt die unbestückten Platinen, damit ihre Ausrichtung zu den Kabeldurchführungen erkennbar ist.
 
 Der Deckel hat zwei Öffnungen mit Ø 7,8 mm für die Fassungen von LED1 (blau) und LED2 (grün). LED3 und LED4 sind Reserveplätze auf der Anzeigeplatine.
 

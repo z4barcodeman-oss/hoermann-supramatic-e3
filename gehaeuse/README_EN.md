@@ -19,7 +19,7 @@
 
 ![Both boards in the open enclosure base](../bilder/gehaeuse-platinen-einbaulage.webp)
 
-The ESP32 interface board is on the left and the power supply board is on the right. The boards are shown without components so their orientation relative to the cable entries is visible.
+In this top view, the power supply board is on the left and the ESP32 interface board is on the right. The boards are shown without components so their orientation relative to the cable entries is visible.
 
 The lid has two Ø 7.8 mm holes for the blue LED1 and green LED2 holders. LED3 and LED4 are spare positions on the indicator board. Import STL files in millimetres at 100% scale. Base dimensions include the mounting tabs.
 
