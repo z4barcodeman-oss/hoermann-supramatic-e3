@@ -12,7 +12,7 @@ Mit einer ESP32-Box pro Tor lässt sich der SupraMatic E3 über Home Assistant �
 
 Für jedes Tor gibt es eine eigene Bedienung und Diagnose. Die Endlagen werden als Text und mit zwei Anzeigen dargestellt: Grün steht für geschlossen, Rot für offen. Die Busdiagnose zeigt, ob die Box ein gültiges Telegramm empfangen hat. Das ist bei der Inbetriebnahme wichtig: Ein ESP32 kann bereits im WLAN erreichbar sein, während der Antrieb noch keine Daten liefert.
 
-Bleibt ein Tor fünf Minuten offen, erhalten beide eingerichteten iPhones eine Meldung mit dem Namen des Tors. Das Schließen erfolgt manuell. In der erprobten Installation ist die App auch unterwegs über Nabu Casa erreichbar.
+Bleibt das Tor fünf Minuten offen, sendet Home Assistant eine Meldung mit dem Namen des Tors an das eingerichtete Smartphone. Das Schließen erfolgt manuell. Für ein zweites Tor lässt sich die Benachrichtigung separat einrichten. Sie kann an dasselbe Smartphone oder an weitere Geräte gehen. In der erprobten Installation ist die App auch unterwegs über Nabu Casa erreichbar.
 
 ## Aufbau pro Tor
 
