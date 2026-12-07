@@ -8,7 +8,7 @@ One ESP32 box per door provides open, stop and close controls alongside the orig
 
 In the original installation, both iPhones receive the door name after five minutes open. Closing is manual. Remote access uses Nabu Casa.
 
-Each box contains a 5 V power board, an ESP32/RS485 interface and a lid-mounted indicator board. All three bare PCBs are available from Mario Andres on request. The power and interface boards are revision 1.2, including the updated labels and the interface test pads checked in the Gerber viewer.
+Each box contains a 5 V power board, an ESP32/RS485 interface and a lid-mounted indicator board. All three bare PCBs are available from Mario Andres on request. For availability and shipping, email me at [z4_barcodeman@me.com](mailto:z4_barcodeman@me.com). The power and interface boards are revision 1.2, including the updated labels and the interface test pads checked in the Gerber viewer.
 
 **Before the first bus test, read the reported fault 4 and loss of local control in the [commissioning guide](dokumentation/COMMISSIONING_EN.md).**
 
