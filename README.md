@@ -2,6 +2,8 @@
 
 [English](README_EN.md)
 
+> **Nachbau, Inbetriebnahme und Betrieb erfolgen auf eigene Gefahr.** Ich kann keinen persönlichen technischen Support für den Nachbau oder die Fehlersuche zusagen.
+>
 > **Voraussetzungen für den Nachbau.** Dieses Projekt richtet sich an Personen mit praktischer Erfahrung in der Elektronik. Wer die Box nachbaut, sollte einen Verdrahtungsplan lesen, bedrahtete Bauteile löten, Pinbelegungen und Polarität prüfen und Fehler auf der Kleinspannungsseite mit dem Multimeter eingrenzen können. Arbeiten am 230-V-Netzteil setzen die Qualifikation als Elektrofachkraft voraus.
 
 Mit einer ESP32-Box pro Tor lässt sich der SupraMatic E3 über Home Assistant öffnen, stoppen und schließen. Taster und Handsender lassen sich weiterhin verwenden. Der Aufbau läuft an zwei Sektionaltoren mit SupraMatic E3.
