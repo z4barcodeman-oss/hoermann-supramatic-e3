@@ -37,7 +37,7 @@ Wer bereits eine passende Crimpzange besitzt, braucht nur die fehlenden Hülseng
 
 ![ESP32-Interface Rev. 1.2 mit aufgestecktem ESP32 und RS485-Modul](bilder/esp32-interface-3d.webp)
 
-Der rechts neben dem RS485-Modul dargestellte Widerstand R3 (120 Ω, DNP) bleibt beim erprobten Aufbau frei. J3 führt zur blauen LED1 im Deckel, auch wenn am Stecker im Bild „LED gn“ steht.
+Der rechts neben dem RS485-Modul dargestellte Widerstand R3 (120 Ω, DNP) bleibt beim erprobten Aufbau frei. J3 („LED bl“) führt zur blauen LED1 im Deckel. Sie zeigt die Versorgung des ESP32 an.
 
 | Position | Stück | Bestückung |
 |---|---:|---|

@@ -29,7 +29,7 @@ Quantities refer to one assembled box. Reference designators are local to each b
 | C2 | 1 | Frolyt E-KS3243, 100 µF / 25 V, ±20 %, radial, Ø 6.8 × 12.5 mm, 2.5 mm lead pitch. Observe polarity. Allow clearance for the larger body around the Ø 5 mm CAD outline (2.54 mm pitch). [Conrad 3046260](https://www.conrad.de/de/p/3046260.html) |
 | J1 | 1 | Two-pin power input, schematic XH-2P-2.54. Export lists C9900003929. Check mating connector against sample. |
 | J2 | 1 | Three-pin bus terminal, KF301-5.0-3P, pitch 5.00 mm. [KEFA C474882](https://www.lcsc.com/product-detail/C474882.html) |
-| J3 | 1 | Two-pin LED connector, 2.54 mm. Pin 1 feeds blue LED1 anode via R2, pin 2 is ground. Rendering reads “LED gn”. Export part is a female header. Match header type to cable. [C49661](https://www.lcsc.com/product-detail/C49661.html) |
+| J3 | 1 | Two-pin LED connector, 2.54 mm. Pin 1 feeds blue LED1 anode via R2, pin 2 is ground. J3 is marked “LED bl” and connects to the blue ESP32 power indicator (LED1) in the lid. Export part is a female header. Match header type to cable. [C49661](https://www.lcsc.com/product-detail/C49661.html) |
 
 For a removable 30-pin ESP32 (U1), use **two straight single-row female headers with 15 contacts each and a 2.54 mm pitch** per box. Ready-made 1×15 headers are available. Longer cuttable socket strips can also be trimmed to 15 usable contacts each. Trim breakaway male headers to the pin count of the corresponding connector. Check fit and alignment with the mating part before soldering. For U2, check the pitch of both rows on the module. [Example 1×15 socket strip](https://www.esto.de/detail/index/sArticle/3638/number/72829)
 
