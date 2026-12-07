@@ -15,6 +15,12 @@
 
 ![Aufnahmen für Netzteil- und Interfaceplatine, umlaufende Dichtungsnut und seitliche Kabeldurchführungen](../bilder/gehaeuse-unterteil.webp)
 
+**Dichtung im Unterteil**
+
+![Schwarze EPDM-Rundschnur in der umlaufenden Nut des Unterteils](../bilder/gehaeuse-dichtung.webp)
+
+Die [Dichtungsschnur als STEP-Körper](Dichtungsschnur_3mm.step) liegt im selben Koordinatensystem wie das Unterteil. Bei offenem Deckel steht die Rundschnur (Ø 3 mm) im Modell 0,7 mm über den Gehäuserand.
+
 **Einbaulage der Platinen**
 
 ![Beide Platinen im offenen Gehäuseunterteil](../bilder/gehaeuse-platinen-einbaulage.webp)

@@ -15,6 +15,12 @@
 
 ![Mounting bosses for the power supply and interface boards, perimeter gasket groove and side cable entries](../bilder/gehaeuse-unterteil.webp)
 
+**Gasket in the enclosure base**
+
+![Black EPDM cord seated in the perimeter groove of the base](../bilder/gehaeuse-dichtung.webp)
+
+The [gasket cord STEP solid](Dichtungsschnur_3mm.step) uses the same coordinate system as the base. With the lid open, the 3 mm round cord projects 0.7 mm above the rim in the model.
+
 **Board placement**
 
 ![Both boards in the open enclosure base](../bilder/gehaeuse-platinen-einbaulage.webp)
