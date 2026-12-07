@@ -8,7 +8,7 @@
 
 One ESP32 box per door provides open, stop and close controls alongside the original pushbutton and remotes. The project is in use on two SupraMatic E3 sectional doors. Each dashboard shows the door state, with green for closed and red for open. A separate diagnostic indicates receipt of a valid bus telegram. Wi-Fi can already be connected while the opener is still silent.
 
-In the original installation, both iPhones receive the door name after five minutes open. Closing is manual. Remote access uses Nabu Casa.
+If the door stays open for five minutes, Home Assistant sends a notification with the door name to the configured smartphone. Closing is manual. A second door can have its own notification, which can go to the same smartphone or to additional devices. The original installation uses Nabu Casa for remote access.
 
 Each box contains a 5 V power board, an ESP32/RS485 interface and a lid-mounted indicator board. All three bare PCBs are available from Mario Andres on request. For availability and shipping, email me at [z4_barcodeman@me.com](mailto:z4_barcodeman@me.com). The power and interface boards are revision 1.2, including the updated labels and the interface test pads checked in the Gerber viewer.
 
