@@ -25,7 +25,7 @@ Unter **Einstellungen → Geräte & Dienste** das entdeckte ESPHome-Gerät konfi
 
 ## 3. Box anschließen und Versorgung prüfen
 
-USB abziehen. Box und Antrieb zum Verdrahten spannungsfrei schalten. Arbeiten am 230-V-Teil gehören in die Hände einer Elektrofachkraft. Das programmierte DevKit einsetzen und Netzteil-, Interface- und Deckelplatine nach dem [Verdrahtungsplan](Hoermann_Box_Wiring_DE.pdf) verbinden. Der LED-Anschluss H1-LED im Originalplan entspricht J3 auf Interface-Rev. 1.2 (Pin 1 Plus, Pin 2 Minus). Für den Busanschluss an J2 gilt die [UAP-Pinbelegung](Hoermann_UAP_Bus_Pinout_DE.pdf). Bus-Pin 5 (+24 V) bleibt frei. Die Box erhält ihre 5 V vom eigenen Netzteil.
+USB abziehen. Box und Antrieb zum Verdrahten spannungsfrei schalten. Arbeiten am 230-V-Teil gehören in die Hände einer Elektrofachkraft. Das programmierte DevKit einsetzen und Netzteil-, Interface- und Deckelplatine nach dem [Verdrahtungsplan](Hoermann_Box_Wiring_DE.pdf) verbinden. Auf der Interfaceplatine Rev. 1.2 führt J3/1 LED+ und J3/2 LED−. Auf Rev. 1.1 heißt dieser Anschluss H1-LED. Für den Busanschluss an J2 gilt die [UAP-Pinbelegung](Hoermann_UAP_Bus_Pinout_DE.pdf). Bus-Pin 5 (+24 V) bleibt frei. Die Box erhält ihre 5 V vom eigenen Netzteil.
 
 Bei berührungssicher abgedecktem Netzteil die Versorgung an den Messpads der **Interfaceplatine** prüfen. TP1 ist der gemeinsame Massebezug.
 

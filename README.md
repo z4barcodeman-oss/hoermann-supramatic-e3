@@ -30,7 +30,7 @@ Die folgenden Unterlagen beschreiben die überarbeitete Beschriftung der Netztei
 
 [Hörmann-Busbelegung (Deutsch, PDF)](dokumentation/Hoermann_UAP_Bus_Pinout_DE.pdf) · [English PDF](dokumentation/Hoermann_UAP_Bus_Pinout_EN.pdf)
 
-Im deutschen Originalplan heißt der LED-Anschluss am Interface H1-LED (Rev. 1.1). Auf Rev. 1.2 ist das J3, Pin 1 (+) und Pin 2 (−).
+Auf der Interfaceplatine Rev. 1.2 führt J3/1 LED+ und J3/2 LED−. Auf Rev. 1.1 heißt dieser Anschluss H1-LED.
 
 **Vor dem ersten Bustest den Hinweis zu Fehler 4 in der [Inbetriebnahme](dokumentation/INBETRIEBNAHME.md) lesen.**
 
