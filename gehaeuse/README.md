@@ -7,6 +7,14 @@
 | Deckel | [STL](Gehaeuse_Deckel.stl) | [STEP](Gehaeuse_Deckel.step) | 240 × 102 × 25 mm |
 | Unterteil | [STL](Gehaeuse_Unterteil.stl) | [STEP](Gehaeuse_Unterteil.step) | 240 × 142 × 40 mm |
 
+**Deckel von innen**
+
+![Zwei Öffnungen für die LED-Fassungen und zwei Befestigungsdome für die Anzeigeplatine](../bilder/gehaeuse-deckel.webp)
+
+**Unterteil von innen**
+
+![Aufnahmen für Netzteil- und Interfaceplatine, umlaufende Dichtungsnut und seitliche Kabeldurchführungen](../bilder/gehaeuse-unterteil.webp)
+
 Der Deckel hat zwei Öffnungen mit Ø 7,8 mm für die Fassungen von LED1 (blau) und LED2 (grün). LED3 und LED4 sind Reserveplätze auf der Anzeigeplatine.
 
 Die STL-Dateien in Millimetern mit 100 % Skalierung importieren. Die Maße in der Tabelle geben die gesamte Ausdehnung des jeweiligen STL-Modells an. Beim Unterteil zählen die Befestigungslaschen mit.
