@@ -18,7 +18,7 @@ Bleibt ein Tor fünf Minuten offen, wird eine Meldung an ein eingerichtetes Hand
 - Eine Interfaceplatine trägt den ESP32 und das RS485-Modul für den Anschluss an den Antrieb.
 - Eine LED-Platine im Deckel zeigt den Versorgungszustand an.
 
-**Platinenbezug:** Alle drei unbestückten Leiterplatten (Netzteil, ESP32-Interface und LED-Anzeige) sind auf Anfrage bei Mario Andres erhältlich. Die Stückliste enthält die Bauteile für die Selbstbestückung.
+**Platinenbezug:** Alle drei unbestückten Leiterplatten (Netzteil, ESP32-Interface und LED-Anzeige) sind auf Anfrage bei Mario Andres erhältlich. Für Verfügbarkeit und Versand schreib mir an [z4_barcodeman@me.com](mailto:z4_barcodeman@me.com). Die Stückliste enthält die Bauteile für die Selbstbestückung.
 
 Die folgenden Unterlagen beschreiben die überarbeitete Beschriftung der Netzteil- und Interfaceplatine in Revision 1.2. Die im Gerber-Viewer kontrollierten Messpads der Interfaceplatine gehören zu dieser Revision.
 
