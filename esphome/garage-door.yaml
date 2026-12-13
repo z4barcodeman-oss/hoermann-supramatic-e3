@@ -1,3 +1,6 @@
+# External components: https://github.com/14yannick/hoermann_door
+# MIT License; Copyright (c) 2021 stephan192.
+# Full upstream license: ../licenses/hoermann_door-MIT.txt
 # For a second door, choose a unique node name and fallback SSID.
 esphome:
   name: garage-door-1
