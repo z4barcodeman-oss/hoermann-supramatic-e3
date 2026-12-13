@@ -21,3 +21,9 @@ Each box contains a 5 V power board, an ESP32/RS485 interface and a lid-mounted 
 - [Single-door ESPHome configuration](esphome/garage-door.yaml)
 
 Set `wifi_ssid`, `wifi_password`, `garage_api_key` and `garage_fallback_password` locally. For another door, choose distinct node, display and fallback hotspot names and separate device credentials. After pairing, verify ESP32 connectivity, valid bus reception and the actual door position as described in the commissioning guide.
+
+## Software license and attribution
+
+The ESPHome configuration uses the external components `uapbridge` and `uapbridge_esp` from [14yannick/hoermann_door](https://github.com/14yannick/hoermann_door). The upstream project is MIT-licensed (Copyright (c) 2021 stephan192). The [complete original license text](licenses/hoermann_door-MIT.txt) is included here. When redistributing the upstream code or firmware containing it, include the applicable license and copyright notices.
+
+This MIT license applies to the identified third-party components, not automatically to this project's own hardware designs, PCBs, enclosure files or documentation. This notice grants no additional license for those materials.
