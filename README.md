@@ -43,3 +43,9 @@ Auf der Interfaceplatine Rev. 1.2 führt J3/1 LED+ und J3/2 LED−.
 [Englische Gerätekonfiguration für ein Tor](esphome/garage-door.yaml). Die Vorlage basiert auf der Konfiguration der laufenden Box. Für einen neuen ESP32 die vier Einträge `wifi_ssid`, `wifi_password`, `garage_api_key` und `garage_fallback_password` in der lokalen ESPHome-`secrets.yaml` hinterlegen. Für den API-Schlüssel einen eigenen, Base64-kodierten 32-Byte-Schlüssel verwenden. Bei einer zweiten Box Gerätenamen, Anzeigenamen und Hotspot-Namen anpassen und eigene Geräteschlüssel verwenden.
 
 Nach dem Einbinden in Home Assistant zuerst **ESP32 Connection**, dann **Valid Bus Telegram** prüfen. Letzteres zeigt, ob die Box ein gültiges Telegramm vom Antrieb empfangen hat. Anschließend **Door Status** mit der tatsächlichen Torstellung vergleichen.
+
+## Software-Lizenz und Urheberhinweise
+
+Die ESPHome-Vorlage bindet die externen Komponenten `uapbridge` und `uapbridge_esp` aus [14yannick/hoermann_door](https://github.com/14yannick/hoermann_door) ein. Das Fremdprojekt steht unter der MIT-Lizenz (Copyright (c) 2021 stephan192). Der [vollständige Original-Lizenztext](licenses/hoermann_door-MIT.txt) ist hier hinterlegt. Bei Weitergabe des Fremdcodes oder entsprechender Firmware sind die einschlägigen Lizenz- und Urheberhinweise mitzugeben.
+
+Diese MIT-Lizenz bezieht sich auf die genannten Fremdkomponenten, nicht pauschal auf die eigenen Hardwareentwürfe, Leiterplatten, Gehäusedateien oder Dokumentationen dieses Projekts. Für diese wird durch diesen Hinweis keine zusätzliche Lizenz erteilt.
